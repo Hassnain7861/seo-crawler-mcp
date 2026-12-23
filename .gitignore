@@ -1,0 +1,6 @@
+# saved crawls and exports contain data from the sites you crawl
+data/
+sf-output/
+__pycache__/
+*.pyc
+.DS_Store
